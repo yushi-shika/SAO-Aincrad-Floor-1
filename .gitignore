@@ -1,0 +1,17 @@
+.DS_Store
+.vercel/
+.env*
+node_modules/
+__pycache__/
+*.pyc
+*.orig
+*.log
+*.app/
+*.pem
+*.key
+*.part
+*.tmp
+/work/v4/compressed/
+/worldgen/transport/cache/
+/town/v04/*.html
+/rebuilt/

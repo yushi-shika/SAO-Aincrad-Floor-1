@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#081921"><meta name="robots" content="noindex,nofollow">
+<title>アインクラッド 第一層 ｜ AINCRAD ATLAS</title>
+<meta name="description" content="アインクラッド第一層の非公式景観地図。はじまりの街、ホルンカ、トールバーナの詳細図とゲームの探索記録を見比べる。">
+<link rel="icon" href="emblem.svg"><link rel="preload" as="image" href="assets/worldgen.webp"><link rel="stylesheet" href="style.css">
+</head><body>
+<main id="board" aria-label="地図。ドラッグで移動、ホイールまたはピンチで拡大縮小" tabindex="0">
+<div id="plate"><div id="paint"></div><div id="paths"></div></div><div id="pins"></div>
+</main>
+<header>
+<button class="brand" data-action="world"><img src="emblem.svg" alt=""><span><b>AINCRAD</b><small><i></i>第一層 地図帳<i></i></small></span></button>
+<nav id="views"><button data-action="world"><i data-i="Map"></i>広域図</button><button data-action="townMenu"><i data-i="Castle"></i>市街図<i data-i="ChevronDown"></i></button><button data-action="log"><i data-i="Route"></i>探索記録</button></nav>
+<div class="tools"><button class="square" data-action="layers" title="表示設定" aria-label="表示設定"><i data-i="Layers"></i></button><button class="square" data-action="info" title="地図と資料について" aria-label="地図と資料について"><i data-i="Info"></i></button></div>
+</header>
+<div id="subnav"></div>
+<aside id="panel"><div id="browse">
+<div class="phead"><h1><i data-i="Compass"></i><span id="heading">地点一覧</span></h1><small id="number"></small><button class="plain" data-action="hide" aria-label="一覧を閉じる"><i data-i="PanelLeftClose"></i></button></div>
+<label class="search"><i data-i="Search"></i><input id="search" type="search" placeholder="地名・施設を検索" autocomplete="off" aria-label="地名・施設を検索"><kbd>/</kbd></label>
+<div id="filters"></div><div id="list"></div></div>
+<section id="detail" hidden></section></aside>
+<button id="openList" data-action="show"><i data-i="List"></i><span>地点一覧</span></button>
+<div id="compass" aria-hidden="true"><svg viewBox="-50 -50 100 100"><g fill="none" stroke="currentColor"><circle r="34" stroke-width=".6"/><circle r="30" stroke-width="2" stroke-dasharray=".8 5.483"/><path d="M-24-24 24 24M24-24-24 24M-34 0H34" opacity=".5"/><path fill="#0d2026" d="m0-31 6 25 21 6-21 6-6 25-6-25-21-6 21-6Z"/><path fill="currentColor" d="M0-31 6-6 0 0-6-6zM0 0V31L-6 6zM0 0-27 0-6-6ZM0 0H27L6 6Z"/></g><g text-anchor="middle" fill="currentColor" font-family="Georgia" font-size="11"><text y="-38">N</text><text y="46">S</text><text x="-42" y="4">W</text><text x="42" y="4">E</text></g></svg></div>
+<div class="zoom"><button data-action="zoomIn" aria-label="拡大"><i data-i="Plus"></i></button><output id="scale">100%</output><button data-action="zoomOut" aria-label="縮小"><i data-i="Minus"></i></button><button data-action="fit" aria-label="全体を表示" title="全体を表示"><i data-i="Maximize"></i></button></div>
+<div id="foot"><div id="key"></div><button data-action="info" id="edition">非公式・復元図</button></div>
+<div id="pop" hidden></div><div id="toast" role="status" hidden></div>
+<dialog id="about"></dialog>
+<script src="icons.js"></script><script src="places.js"></script><script src="atlas-data.js"></script><script src="app.js"></script>
+</body></html>

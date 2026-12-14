@@ -1,0 +1,96 @@
+雨上がりの広場　素材と出典
+
+街の設計、時計塔、回廊、彫刻、装飾、花、衣装の一部、動き、撮影はこのシーン用に制作。
+物語のための架空の場所です。地形資料の一部を加工し、街と遠景を組み合わせています。
+
+遠景の地表　SWISSIMAGE ©swisstopo
+https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices
+https://data.geo.admin.ch/ch.swisstopo.swissimage/swissimage/ch.swisstopo.swissimage_3857_0.5.pmtiles
+
+遠景の標高　Europe terrain data produced using Copernicus data and information funded by the European Union - EU-DEM layers. Global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey. Adapted from Terrain Tiles by Mapzen via AWS Open Data on 2026-12-12.
+https://registry.opendata.aws/terrain-tiles/
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+
+人のベースと衣装の一部　MakeHuman Community / MPFB2 (CC0 assets)
+https://github.com/makehumancommunity/mpfb2/blob/3dd4b202ab5c2f1ac47e391d89302e0258ca3803/LICENSE.ASSETS.md
+https://static.makehumancommunity.org/assets/assetpacks.html
+CC0 packs for local fitting
+https://static.makehumancommunity.org/assets/assetpacks/bodyparts05.html
+https://static.makehumancommunity.org/assets/assetpacks/dress01.html
+https://static.makehumancommunity.org/assets/assetpacks/eyebrows01.html
+https://static.makehumancommunity.org/assets/assetpacks/hats01.html
+https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html
+https://static.makehumancommunity.org/assets/assetpacks/pants01.html
+https://static.makehumancommunity.org/assets/assetpacks/shirts01.html
+https://static.makehumancommunity.org/assets/assetpacks/shoes01.html
+https://static.makehumancommunity.org/assets/assetpacks/skirts01.html
+https://static.makehumancommunity.org/assets/assetpacks/suits01.html
+
+鳩のベース　Mint / City Pigeon (CC0)
+https://mint.gg/free-3d-models/city-pigeon
+https://creativecommons.org/publicdomain/zero/1.0/
+
+環境光、樹木、植物、陶器、青果、木箱、織物、石や木の表面　Poly Haven (CC0)
+https://polyhaven.com/license
+https://polyhaven.com/a/antique_ceramic_vase_01
+https://polyhaven.com/a/bark_platanus
+https://polyhaven.com/a/brass_pot_01
+https://polyhaven.com/a/carved_wooden_plate
+https://polyhaven.com/a/castle_brick_02_white
+https://polyhaven.com/a/ceramic_vase_03
+https://polyhaven.com/a/clay_roof_tiles_02
+https://polyhaven.com/a/cobblestone_floor_08
+https://polyhaven.com/a/dark_rock_02
+https://polyhaven.com/a/dirt_floor
+https://polyhaven.com/a/fern_02
+https://polyhaven.com/a/fir_tree_01
+https://polyhaven.com/a/flower_empodium
+https://polyhaven.com/a/flower_gazania
+https://polyhaven.com/a/flower_heliophila
+https://polyhaven.com/a/flower_ursinia
+https://polyhaven.com/a/food_apple_01
+https://polyhaven.com/a/food_pears_asian_01
+https://polyhaven.com/a/food_pomegranate_01
+https://polyhaven.com/a/grass_bermuda_01
+https://polyhaven.com/a/green_metal_rust
+https://polyhaven.com/a/jacaranda_tree
+https://polyhaven.com/a/jug_01
+https://polyhaven.com/a/kloppenheim_06_puresky
+https://polyhaven.com/a/large_sandstone_blocks_01
+https://polyhaven.com/a/lemon
+https://polyhaven.com/a/lichen_rock
+https://polyhaven.com/a/marble_rock_01
+https://polyhaven.com/a/marble_rock_03
+https://polyhaven.com/a/monastery_stone_floor
+https://polyhaven.com/a/mossy_rock
+https://polyhaven.com/a/mud_forest
+https://polyhaven.com/a/nettle_plant
+https://polyhaven.com/a/old_planks_02
+https://polyhaven.com/a/old_sandstone_02
+https://polyhaven.com/a/periwinkle_plant
+https://polyhaven.com/a/planter_pot_clay
+https://polyhaven.com/a/rock_surface
+https://polyhaven.com/a/roof_slates_02
+https://polyhaven.com/a/rough_linen
+https://polyhaven.com/a/rusty_metal_03
+https://polyhaven.com/a/sandstone_blocks_05
+https://polyhaven.com/a/shrub_02
+https://polyhaven.com/a/shrub_sorrel_01
+https://polyhaven.com/a/stone_pavers
+https://polyhaven.com/a/tree_small_02
+https://polyhaven.com/a/weathered_brown_planks
+https://polyhaven.com/a/weathered_peeling_timber
+https://polyhaven.com/a/white_plaster_02
+https://polyhaven.com/a/white_plaster_rough_01
+https://polyhaven.com/a/white_sandstone_blocks_02
+https://polyhaven.com/a/wicker_basket_01
+https://polyhaven.com/a/wicker_basket_02
+https://polyhaven.com/a/wine_barrel_01
+https://polyhaven.com/a/wood_table_worn
+https://polyhaven.com/a/wooden_crate_01
+https://polyhaven.com/a/worn_cracked_plaster
+https://polyhaven.com/a/worn_rock_natural_01
+
+街道と平原の地表　Poly Haven (CC0)
+https://polyhaven.com/a/grass_ground
+https://polyhaven.com/a/rocky_gravel

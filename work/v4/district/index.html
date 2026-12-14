@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#283835"><meta name="robots" content="noindex,nofollow">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="雨上がりの広場">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<!-- launcher -->
+<title>雨上がりの広場 ｜ 第一層を歩く</title>
+<script>if(location.pathname.endsWith('/walk'))history.replaceState(null,'',location.pathname+'/'+location.search+location.hash)</script>
+<link rel="icon" href="emblem.svg"><link rel="stylesheet" href="stroll.css?v=c8081c2b3">
+<link rel="license" href="credits.txt">
+</head><body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0">
+<defs>
+<symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM15.5 8.5a5 5 0 0 1 0 7M18.6 5.4a9 9 0 0 1 0 13.2"/></symbol>
+<symbol id="i-silent" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16.6 9.4l5 5.2m0-5.2-5 5.2"/></symbol>
+<symbol id="i-full" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+<symbol id="i-window" viewBox="0 0 24 24"><path d="M3 9h6V3m6 0v6h6m0 6h-6v6m-6 0v-6H3"/></symbol>
+<symbol id="i-map" viewBox="0 0 24 24"><path d="M2.5 5.6 9 3l6 2.6L21.5 3v15.4L15 21l-6-2.6L2.5 21zM9 3v15.4M15 5.6V21"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+<symbol id="i-walk" viewBox="0 0 24 24"><circle cx="14" cy="4" r="1.55"/><path d="m12.4 7.6-2 6.1 4.1 2.8 1.2 5m-5.5-6.3-1.45 3.3L4 21m2-8 1.5-3.5 4.9-1.9 3.6 4.2 3.6.9"/></symbol>
+<symbol id="i-way" viewBox="0 0 24 24"><path d="M3 12 12 3l9 9-9 9zM9 14v-2a1.2 1.2 0 0 1 1.2-1.2h5M13 8.6l2.2 2.2L13 13"/></symbol>
+<symbol id="i-locate" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/></symbol>
+<symbol id="i-aim" viewBox="0 0 24 24"><path d="M12 1v7m0 8v7M1 12h7m8 0h7"/><circle cx="12" cy="12" r="7.5"/></symbol>
+<symbol id="i-run" viewBox="0 0 24 24"><path d="m3 17 8-10 5 2 3 4h3M6 8l2-3h5M2 12h4m-3 8h4l5-6 3 2-2 5"/><circle cx="17.5" cy="4" r="1.6"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></symbol>
+</defs></svg>
+<main id="stage">
+<canvas id="view" tabindex="0" aria-label="三次元の散策。WASDで移動、ドラッグで見回し、Spaceで二段ジャンプ、Gで飛行、Mで地図。"></canvas>
+<div id="veil" class="opening"><div><span class="vignette">APRÈS LA PLUIE</span><h1>雨上がりの広場</h1><p class="reach">雲海から北の塔へ</p><div class="track"><b id="meter"></b></div><p id="status" role="status">時計塔の街を読み込んでいます</p><button class="cream" id="retry" hidden>読み直す</button><button class="cream" id="economy" hidden>軽量表示で開く</button></div><small class="terrain-note">SWISSIMAGE ©swisstopo · EU-DEM · USGS · Mapzen</small></div>
+<div id="hud" hidden>
+<header class="rail">
+<button id="atlas" title="第一層の地図　M" aria-label="第一層の地図を開く"><span class="seal"><svg viewBox="0 0 46 46" id="rose"><circle cx="23" cy="23" r="19.6"/><path d="M2 23h5M39 23h5M23 2v5m0 32v5M9 9l2.6 2.6M37 9l-2.6 2.6M37 37l-2.6-2.6M9 37l2.6-2.6"/><g id="needle"><path d="M23 8l5 15-5 15-5-15Z"/><path d="M23 8l5 15-5-1.6-5 1.6Z" fill="currentColor"/></g></svg></span><span class="area"><span id="where">三街道の市</span><small><svg><use href="#i-map"/></svg><span id="mapHint">第一層の地図</span></small></span></button>
+<div id="tools">
+<button id="watch" type="button" aria-controls="sundial" aria-expanded="false" title="時刻を変える　J">
+<svg aria-hidden="true" viewBox="0 0 24 24"><g id="dayGlyph"><circle cx="12" cy="12" r="4.55"/><path d="M12 1.5v3m0 15v3M1.5 12h3m15 0h3M4.6 4.6l1.96 1.96m10.88 10.88 1.96 1.96m0-14.8-1.96 1.96M6.56 17.44 4.6 19.4"/></g><path id="nightGlyph" d="M19.95 16A9.13 9.13 0 0 1 8.04 4.07 9.22 9.22 0 1 0 19.95 16Z"/></svg><span>16:30</span></button>
+<button id="overlook" aria-pressed="false" title="南の城壁から雲海を見る　B"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12V5h4v3h3V5h4v3h3V5h4v7m-18 4c5 0 5-3 9-3s5 3 9 3M3 20c5 0 5-3 9-3s5 3 9 3" /></svg><span>南壁へ</span></button>
+<button id="sound" class="ico" aria-label="音を入れる" aria-pressed="false" title="音を入れる　V"><svg><use href="#i-silent"/></svg></button>
+<button id="full" class="ico opt" aria-label="全画面" title="全画面　F"><svg><use href="#i-full"/></svg></button>
+<button id="menu" class="ico" aria-label="操作と設定" title="操作と設定　I"><svg><use href="#i-menu"/></svg></button>
+</div>
+</header>
+<section id="sundial" aria-label="第一層の時刻" hidden>
+<div class="dayRow"><label for="timeOfDay">時刻</label><output id="localHour" for="timeOfDay">16:30</output><button id="hideTime" aria-label="時刻の設定を閉じる"><svg><use href="#i-close"/></svg></button></div>
+<div class="dayTrack"><input type="range" id="timeOfDay" min="0" max="1439" step="1" value="990" aria-label="時刻を選ぶ"></div>
+<div class="hours"><button data-minute="390">朝</button><button data-minute="720">昼</button><button data-minute="990" title="最初の光に戻す">夕方</button><button data-minute="1068">日没</button><button data-minute="1320">夜</button></div>
+<label class="dayAuto"><input id="advanceTime" type="checkbox">時間を進める<span>24分で一日</span></label>
+</section>
+<button id="guidance" hidden title="地図で経路を見る"><svg id="direction"><use href="#i-arrow"/></svg><span id="goal"></span><span id="remaining"></span></button>
+<div id="lesson"><span class="desktop"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 歩く <i></i>ドラッグで見回す <b class="keyMore"><i></i><kbd>Shift</kbd> 走る <i></i><kbd>Space</kbd> 跳ぶ・二段</b><b class="keyWide"><i></i><kbd>G</kbd> 飛ぶ</b> <i></i><kbd>M</kbd> 地図<b class="keyWide"><i></i><kbd>J</kbd> 時刻</b></span><span class="touch">左で移動 <i></i> 右で見回す <i></i> 左上で地図</span></div>
+<div id="stick" aria-hidden="true"><span></span></div><button id="leap" class="ico footpad" type="button" aria-label="ジャンプ。空中でもう一度で二段ジャンプ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 11 7-7 7 7M12 5v12M5 19q7 4 14 0"/></svg></button>
+<button id="down" class="ico footpad" type="button" aria-label="下降" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 13 7 7 7-7M12 19V4"/></svg></button>
+<button id="land" type="button" title="現在地の近くに着地　G" hidden>着地</button>
+<button id="sprint" aria-label="ダッシュ" aria-pressed="false" class="ico"><svg><use href="#i-run"/></svg></button>
+</div>
+<button id="restore" class="ico" aria-label="操作表示を戻す" hidden><svg><use href="#i-menu"/></svg></button>
+<div id="refining" hidden>質感を読み込み中</div><div id="notice" role="status" aria-live="polite"></div>
+</main>
+<dialog id="settings" class="panel" aria-labelledby="preftitle">
+<div class="section"><button class="ico dismiss" data-dismiss aria-label="閉じる"><svg><use href="#i-close"/></svg></button><h2 id="preftitle">街を歩く</h2>
+<button id="helpBack" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m10 5-7 7 7 7M3 12h18"/></svg>設定に戻る</button>
+<div class="settings-body"><div class="adjust"><div class="one"><label for="quality">描画品質</label><select id="quality"><option value="0">軽量</option><option value="1">標準</option><option value="2">高画質</option><option value="3">最高画質</option></select></div>
+<div class="one"><label for="sense">視点の速さ</label><input type="range" id="sense" min="30" max="200" step="5" value="100"></div>
+<div class="one"><label for="pace">移動速度 <output id="paceValue" for="pace">100%</output></label><input type="range" id="pace" min="65" max="150" step="5" value="100"></div>
+<div class="one"><label for="angle">視野角</label><input type="range" id="angle" min="38" max="86" step="1" value="54"></div>
+<div class="one touch"><label for="autoJog">大きく倒すと小走り</label><input id="autoJog" type="checkbox" checked></div>
+<div class="one"><label for="switchRun">ダッシュを固定</label><input id="switchRun" type="checkbox"></div>
+<div class="one touch"><label for="highRate">移動中は最大60 fps</label><input id="highRate" type="checkbox" checked></div>
+<p id="qualityInfo"></p></div><div class="commands">
+<div class="grid"><button id="fromMap"><svg><use href="#i-map"/></svg>第一層の地図</button><button id="flight" type="button" title="空を飛ぶ・着地する　G" aria-pressed="false">空を飛ぶ</button><button id="home">広場の入口へ</button><button id="clear">表示を隠す</button><button id="capture">マウスで見回す</button><button id="padHelp" aria-controls="help" aria-expanded="false">操作方法</button></div>
+<div class="aux"><button class="subtle" id="defaults">設定を初期化</button></div></div></div>
+<article id="help" hidden>
+<dl class="touch"><dt>左側をなぞる</dt><dd>小さく倒すと歩き、大きく倒すと小走り</dd><dt>右側をなぞる</dt><dd>見回す。右側を2回タップすると水平に戻ります</dd><dt>右下の矢印</dt><dd>タップでジャンプ。空中でもう一度タップすると、さらに高く跳べます</dd><dt>空を飛ぶ</dt><dd>設定で「空を飛ぶ」を選び、矢印を長押しして上昇・下降。画面下の「着地」で地上に戻ります</dd><dt>右上の時刻</dt><dd>光を変える。時間を進めると、24分で一日が巡ります。</dd><dt>右下の人型</dt><dd>長押しでダッシュ。飛行中は加速。そのまま指を動かすと見回せます。タップでダッシュを固定・解除</dd><dt>左上の方位磁針</dt><dd>地図と道案内を開く</dd></dl>
+<dl class="desktop"><dt>W A S D / ↑ ↓</dt><dd>前後左右へ移動</dd><dt>ドラッグ / ← →</dt><dd>見回す</dd><dt>Shift</dt><dd>押している間ダッシュ。飛行中は加速</dd><dt>Space</dt><dd>ジャンプ。空中でもう一度押すと二段ジャンプ</dd><dt>J</dt><dd>時刻の変更と自動進行</dd><dt>G</dt><dd>空を飛ぶ・着地する</dd><dt>Space / C</dt><dd>飛行中の上昇・下降。地上では C でかがむ</dd><dt>ホイール</dt><dd>拡大・縮小</dd><dt>B</dt><dd>南の城壁と散策地点を切り替える</dd><dt>M / V</dt><dd>第一層の地図・音</dd><dt>N</dt><dd>街の詳細地図</dd><dt>T</dt><dd>案内中の自動歩行を開始・停止</dd><dt>F / H / R</dt><dd>全画面・表示・広場の入口</dd><dt>I / Esc</dt><dd>操作と設定・解除</dd></dl>
+<p>早朝から順に市が開き、日が暮れると店じまいが始まります。深夜の街では夜回りの人に会えます。</p>
+<p>三つの湖は浅い所を歩き、深くなると自然に泳ぎます。飛行中に建物の上で着地すると、近くの歩ける場所へ降ります。</p>
+<p>三街道の市から西の森、中央の平原、東の湖へ道が分かれ、北で合流します。南へ行くと果樹園を抜けて時計塔の街に着きます。左上の地図から、地名や街道を選んですぐに移動できます。「自動で進む」で道に沿って歩きます。</p>
+<p>地図で「小径」を選ぶと、草原や湖の短い散策を楽しめます。「入口で案内」は自分で歩くときに、「自動で散策」は風景をゆっくり見たいときに。歩行や見回しの操作で止まり、画面上のボタンか T キーで再開できます。</p>
+<p>南壁の上を歩くには「南壁へ」を押し、「散策に戻る」で元の場所に戻れます。</p>
+<p id="motionHelp" hidden>歩くときにカクついたら、描画品質で「動き優先」を選べます。移動中だけ描画を軽くし、立ち止まると細部まで描き直します。</p>
+<p>ゲームパッドは左スティックで移動、右で視点、左トリガーで走ります。</p></article>
+</div></dialog>
+<dialog id="map" aria-label="街の地図"><div id="mapLayout">
+<div id="sheet"><canvas id="paper" aria-label="街の実測図。ドラッグで移動、ホイールで拡大。"></canvas><button id="closeMap" class="ico" data-dismiss aria-label="閉じる"><svg><use href="#i-close"/></svg></button>
+<div class="zoom"><button id="locate" class="ico" aria-label="現在地"><svg><use href="#i-locate"/></svg></button><button id="more" class="ico" aria-label="拡大">＋</button><button id="less" class="ico" aria-label="縮小">−</button></div><div id="scale">20 m</div></div>
+<aside><div class="mapTitle"><button id="fromTown" title="第一層の地図　M">← 第一層の地図</button><button id="fit">全域を表示</button></div><h2>時計塔の街と草原</h2><div id="list"></div><div id="itinerary"><div><b id="target"></b><span id="metres"></span></div><div class="pair"><button id="trace">道案内</button><button id="jump">ここに移動 <svg><use href="#i-arrow"/></svg></button></div></div></aside>
+</div></dialog>
+<noscript>この街を歩くには JavaScript と WebGL 2 を有効にしてください。</noscript>
+<script src="walk.js?v=beecba44c"></script></body></html>
+

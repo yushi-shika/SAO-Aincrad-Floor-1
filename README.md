@@ -1,12 +1,12 @@
 # 第一層を歩く　雨上がりの広場
 
-**[時計塔の広場から散策を始める](https://aincrad-field-atlas.vercel.app/walk/?v=86b91f6e2#clock)**
+**[時計塔から散策を始める](https://aincrad-field-atlas.vercel.app/walk/?v=b560c9891#clock)**
 
 雨の上がった街から、森や草原、湖へ。パソコンやスマホのブラウザで、好きな時間に好きな道を歩ける3D散策です。インストールは不要です。
 
-[![雨上がりの広場の風景。クリックすると時計塔の広場から始まります](public/walk/cover.webp)](https://aincrad-field-atlas.vercel.app/walk/?v=86b91f6e2#clock)
+[![雨上がりの広場の風景。クリックすると時計塔から始まります](public/walk/cover.webp)](https://aincrad-field-atlas.vercel.app/walk/?v=b560c9891#clock)
 
-## 初めてなら、時計塔の足元から
+## 初めてなら、時計塔から
 
 少し下を向いて、濡れた石畳を見ながら左右に歩いてみてください。空や建物の映り込みが、足を運ぶたびに変わります。右上の時刻を夕暮れに合わせると、同じ広場で街灯がともる様子も楽しめます。
 
@@ -16,10 +16,10 @@
 
 | 出発地点 | こんな散策に |
 | --- | --- |
-| [三街道の市](https://aincrad-field-atlas.vercel.app/walk/?v=86b91f6e2#fork) | 露店をひと巡りしてから、西の森、中央の平原、東の湖へ続く道を選ぶ。 |
-| [ホルンカ](https://aincrad-field-atlas.vercel.app/walk/?v=86b91f6e2#horunka) | 木立の間を抜けて、森に囲まれた村の家並みを歩く。 |
-| [メダイの桟橋](https://aincrad-field-atlas.vercel.app/walk/?v=86b91f6e2#lake) | 桟橋から島を眺め、岸に沿って浅瀬を歩く。深いところでは自然に泳ぎ始めます。 |
-| [南の城壁](https://aincrad-field-atlas.vercel.app/walk/?v=86b91f6e2#wall) | 城壁の上から、街の外に広がる雲海を見渡す。 |
+| [三街道の市](https://aincrad-field-atlas.vercel.app/walk/?v=b560c9891#fork) | 露店をひと巡りしてから、西の森、中央の平原、東の湖へ続く道を選ぶ。 |
+| [ホルンカ](https://aincrad-field-atlas.vercel.app/walk/?v=b560c9891#horunka) | 木立の間を抜けて、森に囲まれた村の家並みを歩く。 |
+| [メダイの桟橋](https://aincrad-field-atlas.vercel.app/walk/?v=b560c9891#lake) | 桟橋から島を眺め、岸に沿って浅瀬を歩く。深いところでは自然に泳ぎ始めます。 |
+| [南の城壁](https://aincrad-field-atlas.vercel.app/walk/?v=b560c9891#wall) | 城壁の上から、街の外に広がる雲海を見渡す。 |
 
 ## 操作方法
 

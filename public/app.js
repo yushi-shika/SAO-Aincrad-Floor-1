@@ -117,10 +117,10 @@ function selectPoint(id,push=true){
  const bg=a[9]?'':('background-size:595px auto;background-position:'+clamp(150-p.x*.601,-291,0)+'px '+clamp(76-p.y*.601,-443,0)+'px');
  content+='<div class="hero" style="background-image:url('+art(m)+');'+bg+'"><span>復元イラスト</span></div><div class="copy"><div class="over">'+PLATES[page][0]+'　／　'+p.cat+'</div><h2>'+p.title+'</h2><p>'+a[7]+'</p><p class="note">'+a[8]+'</p>';
  if(a[9])content+='<button class="cta" data-page="'+a[9]+'">'+icon('Map')+'市街図を開く'+icon('ChevronRight')+'</button>';
- const trail={w1:'entry',w2:'horunka',w3:'town',w4:'tower',w5:'lake',w6:'canyon',
+ const trail={w1:'clock',w2:'horunka',w3:'town',w4:'tower',w5:'lake',w6:'canyon',
   w8:'grove',w9:'plains',w10:'medai',w13:'bridge',w14:'canyon',
-  s1:'entry',s3:'market',s4:'bridge',s5:'fountain',s7:'gallery',s9:'clock',s11:'market'}[p.id];
- if(trail)content+='<a class="cta" href="/walk/#'+trail+'">'+icon('Footprints')+({entry:'時計塔の街',tower:'塔の入口までの道',canyon:'地塁の街道',lake:'湖の桟橋',grove:'西の森',bridge:'北の石橋',clock:'時計塔の広場',market:'青果市場',gallery:'北西の回廊',fountain:'噴水のほとり'}[trail]||esc(p.title))+'を歩く　3D'+icon('ChevronRight')+'</a>';
+  s1:'clock',s3:'market',s4:'bridge',s5:'fountain',s7:'gallery',s9:'clock',s11:'market'}[p.id];
+ if(trail)content+='<a class="cta" href="/walk/#'+trail+'">'+icon('Footprints')+({entry:'時計塔の街',tower:'塔の入口までの道',canyon:'地塁の街道',lake:'湖の桟橋',grove:'西の森',bridge:'北の石橋',clock:'時計塔',market:'青果市場',gallery:'北西の回廊',fountain:'噴水のほとり'}[trail]||esc(p.title))+'を歩く　3D'+icon('ChevronRight')+'</a>';
  const keys=a[6].split(' ');refs=DB.records.filter(v=>keys.includes(v[1])&&!v[0].includes('@'));
  content+='<div class="links">'+(a[10]?source(a[10]):'')+'<button data-page="'+PLATES[m][3]+'">'+icon('Footprints')+'ゲームの探索記録</button></div>';
  }else{

@@ -43,8 +43,8 @@ let places=regionalPlaces(),itinerary=null;
 const viewpoints=countryside.filter(s=>s.view&&hypot(s.view[0],s.view[1])>s.radius+.2)
  .map(s=>({...localView(s,...s.view),name:s.name}));
 function destination(){
- const key=location.hash.slice(1);
- if(key==='fork'||!key&&!comparison)return {id:'fork',title:'三街道の分岐',x:25.23,y:784.13,yaw:-.062,pitch:.028};
+ const key=location.hash.slice(1)||(!comparison?'clock':'');
+ if(key==='fork')return {id:'fork',title:'三街道の分岐',x:25.23,y:784.13,yaw:-.062,pitch:.028};
  if(key.startsWith('field_')){
   const site=countryside.find(s=>s.id===key);
   if(site?.view)return {...localView(site,...site.view),id:key,title:site.name};
